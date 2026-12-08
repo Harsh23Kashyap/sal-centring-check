@@ -1,0 +1,16 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["sal-centring-bench"],
+  "steps": [
+    {"name": "choose ratio 0.6", "actions": [{"click": "[data-ratio='0.6']"}], "expect": [{"text": ["#result", "Ratio 0.6: centred k = 1 minus released k = 2 is 0.0008"]}, {"text": ["#case-gaps", "0.050"]}]},
+    {"name": "choose ratio 0.5", "actions": [{"click": "[data-ratio='0.5']"}], "expect": [{"text": ["#result", "equivalent within plus or minus 0.03"]}]},
+    {"name": "open the reproduction", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"before": [{"click": "[data-ratio='0.7']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}

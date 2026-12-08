@@ -1,0 +1,15 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-05T22:54:52+0530",
+ "files": {
+  "PROTOCOL.md": "4cebc27a149f0405c941b3df92fce66a5e3b6881abd2997bcb28f0d3520d96e6",
+  "environment/pyproject.toml": "949e2127366797dfeda8417d36bbcee7d789a9585227a11f74ec59def7b818a3",
+  "environment/uv.lock": "169a488c056ea51ff9bedcf0d29a81c5b52787d6c52653668f90a1e254171e09",
+  "scripts/analyse.py": "39bec493123810adbe18b2bd3d8d0d9e91c37a110f4eee62728c39e482b0648f",
+  "scripts/eval_worker.py": "ebd70971abdda0342e59a2578e65d6155dee0af2221a76ec6a463fcf049ea5c9",
+  "scripts/fetch_slice.py": "b833f3772ad2977c3cd6d90d1ee96221927d176d64d320683665f1a36c3d1013",
+  "scripts/run_eval.py": "9381eef2b4d0c569ee0a2576f9135c85abdb2a48dd7a09b51c5db465eda7f6d5",
+  "src/salcheck.py": "6dd67b33552205e35c0b4c9623a6eb86aff5a8409b02fe054705cb43aca15b68",
+  "tests/test_salcheck.py": "5a921cbd6604089a5ea56134668d808eb34049c2e7e6c399f572981b2b93fe6f"
+ }
+}

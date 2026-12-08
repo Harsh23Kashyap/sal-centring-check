@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "At all 4 of 4 ratios, the 90 percent interval of the TPR-gap of centred SAL with k = 1 minus that of the released SAL with k = 2 lies inside plus or minus 0.03, over 5 seeds and 8,000 test rows per ratio.",
+   "display_values": [
+    "4",
+    "0.03",
+    "5",
+    "8,000",
+    "90"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "Mean differences (90 percent intervals): 0.0005 (-0.0008 to 0.0019) at ratio 0.5, 0.0008 (0.0004 to 0.0013) at 0.6, -0.0001 (-0.0019 to 0.0017) at 0.7 and -0.0018 (-0.0049 to 0.0013) at 0.8; every half-width (0.0005 to 0.0031) is inside the 0.015 precision floor.",
+   "display_values": [
+    "0.0005",
+    "-0.0008",
+    "0.0019",
+    "0.5",
+    "0.0008",
+    "0.0004",
+    "0.0013",
+    "0.6",
+    "-0.0001",
+    "-0.0019",
+    "0.0017",
+    "0.7",
+    "-0.0018",
+    "-0.0049",
+    "0.0013",
+    "0.8",
+    "0.0014",
+    "0.0018",
+    "0.0031",
+    "0.015"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "At ratio 0.8 the mean TPR-gaps are 0.413 (original), 0.277 (released k = 1), 0.141 (released k = 2) and 0.140 (centred k = 1).",
+   "display_values": [
+    "0.8",
+    "0.413",
+    "0.277",
+    "0.141",
+    "0.140"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Mean TPR-gaps at ratios 0.5, 0.6 and 0.7: original 0.147, 0.243, 0.321; released k = 1 0.147, 0.240, 0.214; released k = 2 0.115, 0.050, 0.053; centred k = 1 0.116, 0.051, 0.053.",
+   "display_values": [
+    "0.147",
+    "0.243",
+    "0.321",
+    "0.240",
+    "0.214",
+    "0.115",
+    "0.050",
+    "0.053",
+    "0.116",
+    "0.051"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Sentiment accuracy of centred k = 1 and released k = 2 differs by at most 0.0014 at any ratio (0.712 against 0.711 at ratio 0.8).",
+   "display_values": [
+    "0.0014",
+    "0.712",
+    "0.711",
+    "0.8"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "In 20 of 20 runs the released top two directions span the two group means and the centred direction is the mean difference, both with cosine above 0.9999; the centred matrix has rank 1.",
+   "display_values": [
+    "20",
+    "0.9999",
+    "1",
+    "2"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Table 2 reports TPR-gaps at ratio 0.8 of 0.40 (original), 0.36 (k = 1) and 0.18 (k = 2); our levels differ because the setup differs (scikit-learn MLP, 20,000 training rows, a 10,000-row slice of each released file).",
+   "display_values": [
+    "2",
+    "0.8",
+    "0.40",
+    "0.36",
+    "0.18",
+    "20,000",
+    "10,000"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Released k = 1 is unstable across seeds at ratios 0.7 and 0.8 (standard deviation of its gap minus the control's: 0.120 and 0.147); in seed 0 at ratio 0.8 it reaches 0.037 against 0.148 for the control and 0.144 for centred k = 1, which this run does not explain.",
+   "display_values": [
+    "0.7",
+    "0.8",
+    "0.120",
+    "0.147",
+    "0",
+    "0.037",
+    "0.148",
+    "0.144"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator passes 81 of 81 checks and rejects 7 of 7 planted corruptions.",
+   "display_values": [
+    "81",
+    "7"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun matched 160 of 160 TPR-gap and accuracy values with a maximum absolute difference of 0 and the same verdict at 4 of 4 ratios.",
+   "display_values": [
+    "160",
+    "0",
+    "4"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Not run: a literature search for prior reports of the centring effect, the 100,000-row training size, the upstream allennlp encoder, other datasets and nonlinear adversaries.",
+   "display_values": [
+    "100,000"
+   ]
+  }
+ ],
+ "ratios": [
+  {
+   "ratio": "0.5",
+   "primary": {
+    "mean": "0.0005",
+    "lo": "-0.0008",
+    "hi": "0.0019",
+    "half": "0.0014",
+    "verdict": "equivalent",
+    "mean_num": 0.0005283262682303586,
+    "lo_num": -0.0008456135993333964,
+    "hi_num": 0.0019022661357941135
+   },
+   "gaps": {
+    "original": "0.147",
+    "released_k1": "0.147",
+    "released_k2": "0.115",
+    "centred_k1": "0.116"
+   }
+  },
+  {
+   "ratio": "0.6",
+   "primary": {
+    "mean": "0.0008",
+    "lo": "0.0004",
+    "hi": "0.0013",
+    "half": "0.0005",
+    "verdict": "equivalent",
+    "mean_num": 0.0008167352613501544,
+    "lo_num": 0.0003539563292558633,
+    "hi_num": 0.0012795141934444454
+   },
+   "gaps": {
+    "original": "0.243",
+    "released_k1": "0.240",
+    "released_k2": "0.050",
+    "centred_k1": "0.051"
+   }
+  },
+  {
+   "ratio": "0.7",
+   "primary": {
+    "mean": "-0.0001",
+    "lo": "-0.0019",
+    "hi": "0.0017",
+    "half": "0.0018",
+    "verdict": "equivalent",
+    "mean_num": -8.3634243928421e-05,
+    "lo_num": -0.0019067335197172257,
+    "hi_num": 0.0017394650318603836
+   },
+   "gaps": {
+    "original": "0.321",
+    "released_k1": "0.214",
+    "released_k2": "0.053",
+    "centred_k1": "0.053"
+   }
+  },
+  {
+   "ratio": "0.8",
+   "primary": {
+    "mean": "-0.0018",
+    "lo": "-0.0049",
+    "hi": "0.0013",
+    "half": "0.0031",
+    "verdict": "equivalent",
+    "mean_num": -0.0018051968145868015,
+    "lo_num": -0.004949466086426161,
+    "hi_num": 0.0013390724572525576
+   },
+   "gaps": {
+    "original": "0.413",
+    "released_k1": "0.277",
+    "released_k2": "0.141",
+    "centred_k1": "0.140"
+   }
+  }
+ ],
+ "band": "0.03",
+ "floor": "0.015",
+ "seeds": "5",
+ "test_rows": "8,000",
+ "level": "90",
+ "acc_08": {
+  "centred_k1": "0.712",
+  "released_k2": "0.711"
+ },
+ "paper_08": {
+  "original": "0.40",
+  "released_k1": "0.36",
+  "released_k2": "0.18"
+ },
+ "checks": {
+  "validator_passed": "81",
+  "corruptions": "7",
+  "rerun_values": "160",
+  "rerun_max_diff": "0"
+ },
+ "data_sha256": "e506567baee8919ded9be6621a6741f4984c163a8874910cfac83d05953e4a9d"
+}

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Centring and spectral attribute removal: an independent check</title>
+  <meta name="description" content="Does centred SAL with one direction match the released SAL with two? An independent check on the fair sentiment setting.">
+  <script type="module" crossorigin src="/sal-centring-check/assets/main-BpE5GvHk.js"></script>
+  <link rel="stylesheet" crossorigin href="/sal-centring-check/assets/main-DDnZk-QG.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Independent check of one result from Shao, Ziser and Cohen, EACL 2023</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The file may be missing or the connection dropped.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app">
+      <section class="split" aria-labelledby="question">
+        <div class="lead">
+          <h1 id="question">Does centred SAL with one direction remove as much bias as the released SAL with two?</h1>
+          <p class="paper-line">The paper showed that projecting out the top directions of the covariance between text vectors and a protected attribute lowers the gap in true positive rate between two author groups, with k = 2 directions doing better than k = 1 on DeepMoji sentiment vectors (Table 2).</p>
+          <h2 class="verdict-head">Our extension, 4 training ratios, 5 seeds each</h2>
+          <p class="verdict">Yes. At 4 of 4 ratios the 90 percent interval of the difference in TPR-gap, centred k = 1 minus released k = 2, lies inside plus or minus 0.03. Each ratio has 5 seeds and 8,000 test rows.</p>
+          <p>Control at ratio 0.8: released k = 2 has a mean TPR-gap of <span data-f="g08-released_k2"></span> and centred k = 1 has <span data-f="g08-centred_k1"></span>. With no removal the gap is <span data-f="g08-original"></span>.</p>
+          <p><a class="action" href="#bench">Open the case bench</a></p>
+        </div>
+        <figure class="chart-panel" aria-labelledby="chart-title">
+          <figcaption id="chart-title">Centred k = 1 minus released k = 2, difference in TPR-gap per ratio, 90 percent interval over 5 seeds. Shaded strip: the plus or minus 0.03 equivalence band.</figcaption>
+          <div id="chart"></div>
+        </figure>
+      </section>
+
+      <section id="bench" class="bench" aria-labelledby="bench-title">
+        <h2 id="bench-title">Case bench: one training ratio from our run</h2>
+        <p class="note">Pick a ratio to see its four conditions side by side, check the extension's verdict against the band, and export a note that the bundled checker can verify.</p>
+        <div class="bench-controls">
+          <fieldset>
+            <legend>Training ratio</legend>
+            <div class="ratio-group" id="ratio-group">
+              <label class="ratio-option"><input type="radio" name="ratio" value="0.5" data-ratio="0.5"><span>0.5</span></label>
+              <label class="ratio-option"><input type="radio" name="ratio" value="0.6" data-ratio="0.6"><span>0.6</span></label>
+              <label class="ratio-option"><input type="radio" name="ratio" value="0.7" data-ratio="0.7"><span>0.7</span></label>
+              <label class="ratio-option"><input type="radio" name="ratio" value="0.8" data-ratio="0.8" checked><span>0.8</span></label>
+            </div>
+          </fieldset>
+          <div class="playback">
+            <button type="button" id="play">Walk through the ratios</button>
+            <button type="button" id="pause" hidden>Pause</button>
+            <span id="playstate" class="muted">stopped</span>
+          </div>
+        </div>
+        <div class="bench-body">
+          <div class="bench-col">
+            <h3 id="case-gaps-title">Mean TPR-gap at the chosen ratio, our run</h3>
+            <dl class="pair-list gaps" id="case-gaps"></dl>
+          </div>
+          <div class="bench-col">
+            <h3>Extension verdict at the chosen ratio</h3>
+            <p id="result" class="result"></p>
+            <div id="mini-band" aria-hidden="true"></div>
+            <p class="muted" id="evidence"></p>
+          </div>
+        </div>
+        <p><button type="button" id="export">Export a note for this ratio</button> <span class="muted" id="export-note">JSON with the data hash and claim ids; check it with <code>python3 website/tools/check_export.py note.json</code></span></p>
+      </section>
+
+      <section class="disclosures" aria-labelledby="more">
+        <h2 id="more">Paper, reproduction and our work</h2>
+
+        <details>
+          <summary>The paper: what it set out to do and its method</summary>
+          <p>Shao, Ziser and Cohen ask how to remove information about a protected attribute, such as an author's dialect group, from text representations without hurting the main task. Their method, spectral attribute removal (SAL), computes the covariance between the representations and the attribute labels, takes its singular value decomposition, and projects the representations onto the space orthogonal to the top k singular directions. A classifier is then trained on the projected vectors.</p>
+          <p>In the fair sentiment setting, the vectors come from DeepMoji encodings of TwitterAAE tweets. The training ratio sets how unevenly the two author groups are split within each sentiment class. Fairness is measured as the TPR-gap: the difference in true positive rate between the two groups.</p>
+        </details>
+
+        <details>
+          <summary>What we reproduced at ratio 0.8, and how close we came</summary>
+          <p>Table 2 of the paper reports TPR-gaps at ratio 0.8 of <span data-f="p08-original"></span> with no removal, <span data-f="p08-released_k1"></span> for k = 1 and <span data-f="p08-released_k2"></span> for k = 2. Our run gives <span data-f="g08-original"></span>, <span data-f="g08-released_k1"></span> and <span data-f="g08-released_k2"></span>. The order matches: k = 2 lowers the gap more than k = 1.</p>
+          <p>The levels differ because our setup differs: a scikit-learn MLP in place of the upstream allennlp encoder, 20,000 training rows in place of the released notebook's 100,000, and a slice of 10,000 rows from each released vector file.</p>
+        </details>
+
+        <details>
+          <summary>Our extension: centring the SAL matrix</summary>
+          <p>The released code builds the SAL matrix without centring the vectors. With a two-column attribute, its top 2 directions then span the two group means, so k = 2 removes the group mean difference exactly. Centred SAL has rank 1 for a binary attribute, and its one direction is that mean difference. We predicted that centred k = 1 would match released k = 2.</p>
+          <p>It did at 4 of 4 ratios (table below). In 20 of 20 runs the released top 2 directions span the group means and the centred direction is the mean difference, both with cosine above 0.9999. At ratio 0.8, sentiment accuracy is <span data-f="a08-centred_k1"></span> for centred k = 1 and <span data-f="a08-released_k2"></span> for released k = 2; across ratios the two differ by at most 0.0014.</p>
+          <div class="scroll-region" role="region" aria-label="Primary result per ratio" tabindex="0">
+            <table id="primary-table">
+              <caption>Centred k = 1 minus released k = 2, difference in TPR-gap, our run</caption>
+              <thead><tr><th scope="col">Ratio</th><th scope="col">Mean</th><th scope="col">90 percent interval</th><th scope="col">Half-width</th><th scope="col">Verdict</th></tr></thead>
+              <tbody></tbody>
+            </table>
+          </div>
+          <p>Every half-width is inside the 0.015 precision floor fixed before the run.</p>
+        </details>
+
+        <details>
+          <summary>What did not fit: released k = 1 across seeds</summary>
+          <p>Released k = 1 is unstable across seeds at ratios 0.7 and 0.8: the standard deviation of its gap minus the control's is 0.120 and 0.147. In seed 0 at ratio 0.8 it reaches a gap of 0.037, against 0.148 for the control and 0.144 for centred k = 1. This run does not explain that seed.</p>
+        </details>
+
+        <details>
+          <summary>Methods and limits</summary>
+          <ul>
+            <li>One dataset (DeepMoji TwitterAAE), one binary attribute, a linear probe only. Other datasets, INLP and the nonlinear adversaries were not run.</li>
+            <li>The encoder is a scikit-learn reimplementation; training uses 20,000 rows, not 100,000.</li>
+            <li>The seed is the unit: 5 seeds per ratio, 8,000 test rows each, 90 percent t intervals.</li>
+            <li>Not run: a literature search for prior reports of the centring effect, training on 100,000 rows and the upstream allennlp encoder.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Evidence and checks</summary>
+          <p>A validator written separately from the run code passes 81 of 81 checks and rejects 7 of 7 planted corruptions. A clean rerun matched 160 of 160 TPR-gap and accuracy values with a maximum absolute difference of 0 and the same verdict at 4 of 4 ratios.</p>
+          <ul id="claim-list" class="claims"></ul>
+        </details>
+
+        <details>
+          <summary>Sources and licences</summary>
+          <ul>
+            <li>Paper: Shao, Ziser and Cohen, "Gold Doesn't Always Glitter: Spectral Removal of Linear and Nonlinear Guarded Attribute Information", EACL 2023, <a href="https://arxiv.org/abs/2203.07893">arXiv 2203.07893</a>.</li>
+            <li>SAL code: <a href="https://github.com/jasonshaoshun/SAL">github.com/jasonshaoshun/SAL</a>, MIT licence. Our check reimplements the projection; no upstream code ships with this page.</li>
+            <li>DeepMoji vectors of TwitterAAE, released with the INLP code of Ravfogel and colleagues (MIT); no licence was found for the vectors themselves.</li>
+            <li>Design review used the unslop signs list by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Gold Doesn't Always Glitter: Spectral Removal of Linear and Nonlinear Guarded Attribute Information"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/sal-centring-check">Source and supplied research evidence</a></p></body>
+</html>

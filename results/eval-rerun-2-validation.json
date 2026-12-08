@@ -1,0 +1,506 @@
+{
+ "validator": "validate/validate_eval.py",
+ "run": "results/runs/eval-rerun-2",
+ "inputs": {
+  "results/runs/eval-rerun-2/analysis.json": "a36d530ce53664fba9686b4ad39b761bfa4065dd6b73faa6b99704248e5ac157",
+  "results/runs/eval-rerun-2/ratio-0.5.json": "24e2ccda7e6ee6ff8e3817ff85ef76de92a58069852d1bf0d617324256f9a8fb",
+  "results/runs/eval-rerun-2/ratio-0.6.json": "f0df693514119c5510a1346dc2515738faef63c62d43e384519f4103b910ce2e",
+  "results/runs/eval-rerun-2/ratio-0.7.json": "70fb3ea1c7fa509ca3f431152b6b7e4e2747cfabc7ad1ce9a50f27476bd00300",
+  "results/runs/eval-rerun-2/ratio-0.8.json": "3d73b0a746de7e2a3645299fe07d2dadeee64865b21e9eee0c9b82265c96dd22",
+  "results/runs/eval-rerun-2/receipt-ratio-0.5.json.gz": "a11505edffd66147f7377f4057f0289af2b985bc32d2b70d75477791e5540257",
+  "results/runs/eval-rerun-2/receipt-ratio-0.6.json.gz": "33e5d849ad9382a97128036bf9424507fdf62d4dc8498c296768aaace1514090",
+  "results/runs/eval-rerun-2/receipt-ratio-0.7.json.gz": "66d9235472d83eadd5777b181956d81effa68438efafd3e4d50a38df15c34536",
+  "results/runs/eval-rerun-2/receipt-ratio-0.8.json.gz": "95683f47a6ce0a5fb7967153b85cb9af2163f29ff3954d7887f7cea8702c3270",
+  "../../cache/datasets/deepmoji-twitteraae-inlp/rows-10000-20000/MANIFEST.json": "798dcb202b78a48c76465e32f252f3c4be5533276deb72c3328cf5a5edad74d7"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "0.5: ratio field",
+   "ok": true,
+   "detail": "0.5"
+  },
+  {
+   "name": "0.5: training size 20000",
+   "ok": true,
+   "detail": "20000"
+  },
+  {
+   "name": "0.5: seeds 0 to 4 in order",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "0.5: conditions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: ratio field",
+   "ok": true,
+   "detail": "0.6"
+  },
+  {
+   "name": "0.6: training size 20000",
+   "ok": true,
+   "detail": "20000"
+  },
+  {
+   "name": "0.6: seeds 0 to 4 in order",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "0.6: conditions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: ratio field",
+   "ok": true,
+   "detail": "0.7"
+  },
+  {
+   "name": "0.7: training size 20000",
+   "ok": true,
+   "detail": "20000"
+  },
+  {
+   "name": "0.7: seeds 0 to 4 in order",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "0.7: conditions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: ratio field",
+   "ok": true,
+   "detail": "0.8"
+  },
+  {
+   "name": "0.8: training size 20000",
+   "ok": true,
+   "detail": "20000"
+  },
+  {
+   "name": "0.8: seeds 0 to 4 in order",
+   "ok": true,
+   "detail": "[0, 1, 2, 3, 4]"
+  },
+  {
+   "name": "0.8: conditions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "accuracy is an integer count over 8000 test rows (80 values)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "TPR-gap is the RMS of two integer count differences over 2000-row cells (80 values)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "TPR-gap count parity equals correct-count parity (80 values)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: values equal the receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: receipt exit code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: values equal the receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: receipt exit code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: values equal the receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: receipt exit code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: values equal the receipt stdout",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: receipt exit code 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "manifest rows 10000 to 20000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: worker read the evaluation slice",
+   "ok": true,
+   "detail": "../../cache/datasets/deepmoji-twitteraae-inlp/rows-10000-20000"
+  },
+  {
+   "name": "0.5: receipt hash neg_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: receipt hash neg_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: receipt hash pos_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: receipt hash pos_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: worker read the evaluation slice",
+   "ok": true,
+   "detail": "../../cache/datasets/deepmoji-twitteraae-inlp/rows-10000-20000"
+  },
+  {
+   "name": "0.6: receipt hash neg_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: receipt hash neg_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: receipt hash pos_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: receipt hash pos_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: worker read the evaluation slice",
+   "ok": true,
+   "detail": "../../cache/datasets/deepmoji-twitteraae-inlp/rows-10000-20000"
+  },
+  {
+   "name": "0.7: receipt hash neg_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: receipt hash neg_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: receipt hash pos_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: receipt hash pos_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: worker read the evaluation slice",
+   "ok": true,
+   "detail": "../../cache/datasets/deepmoji-twitteraae-inlp/rows-10000-20000"
+  },
+  {
+   "name": "0.8: receipt hash neg_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: receipt hash neg_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: receipt hash pos_neg equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: receipt hash pos_pos equals manifest",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "on-disk hash neg_neg equals manifest",
+   "ok": true,
+   "detail": "773c73addd11"
+  },
+  {
+   "name": "on-disk hash neg_pos equals manifest",
+   "ok": true,
+   "detail": "3c0687da94b5"
+  },
+  {
+   "name": "on-disk hash pos_neg equals manifest",
+   "ok": true,
+   "detail": "e22fd3facc78"
+  },
+  {
+   "name": "on-disk hash pos_pos equals manifest",
+   "ok": true,
+   "detail": "6a20116dd9f2"
+  },
+  {
+   "name": "0.5: primary endpoint recomputed equals analysis.json",
+   "ok": true,
+   "detail": "mean 0.000528 ci90 [-0.000846, 0.001902]"
+  },
+  {
+   "name": "0.5: verdict (with 0.015 precision floor) equals analysis.json",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "0.5: original_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.032071"
+  },
+  {
+   "name": "0.5: released_k1_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.032262"
+  },
+  {
+   "name": "0.5: mean gaps recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: mean accuracies recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.5: mechanism cosines above 0.999 in 5 of 5 runs",
+   "ok": true,
+   "detail": "min 1.000000"
+  },
+  {
+   "name": "0.6: primary endpoint recomputed equals analysis.json",
+   "ok": true,
+   "detail": "mean 0.000817 ci90 [0.000354, 0.001280]"
+  },
+  {
+   "name": "0.6: verdict (with 0.015 precision floor) equals analysis.json",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "0.6: original_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.192341"
+  },
+  {
+   "name": "0.6: released_k1_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.190043"
+  },
+  {
+   "name": "0.6: mean gaps recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: mean accuracies recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.6: mechanism cosines above 0.999 in 5 of 5 runs",
+   "ok": true,
+   "detail": "min 1.000000"
+  },
+  {
+   "name": "0.7: primary endpoint recomputed equals analysis.json",
+   "ok": true,
+   "detail": "mean -0.000084 ci90 [-0.001907, 0.001739]"
+  },
+  {
+   "name": "0.7: verdict (with 0.015 precision floor) equals analysis.json",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "0.7: original_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.267448"
+  },
+  {
+   "name": "0.7: released_k1_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.160699"
+  },
+  {
+   "name": "0.7: mean gaps recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: mean accuracies recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.7: mechanism cosines above 0.999 in 5 of 5 runs",
+   "ok": true,
+   "detail": "min 1.000000"
+  },
+  {
+   "name": "0.8: primary endpoint recomputed equals analysis.json",
+   "ok": true,
+   "detail": "mean -0.001805 ci90 [-0.004949, 0.001339]"
+  },
+  {
+   "name": "0.8: verdict (with 0.015 precision floor) equals analysis.json",
+   "ok": true,
+   "detail": "equivalent"
+  },
+  {
+   "name": "0.8: original_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.271085"
+  },
+  {
+   "name": "0.8: released_k1_minus_released_k2 mean recomputed",
+   "ok": true,
+   "detail": "0.135079"
+  },
+  {
+   "name": "0.8: mean gaps recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: mean accuracies recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "0.8: mechanism cosines above 0.999 in 5 of 5 runs",
+   "ok": true,
+   "detail": "min 1.000000"
+  },
+  {
+   "name": "0.8: centred k1 and released k2 mean gaps below released k1",
+   "ok": true,
+   "detail": "original 0.4125, released_k1 0.2765, released_k2 0.1414, centred_k1 0.1396"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "swap two seeds' order",
+   "rejected": true
+  },
+  {
+   "name": "change one TPR-gap by 0.001",
+   "rejected": true
+  },
+  {
+   "name": "drop one seed",
+   "rejected": true
+  },
+  {
+   "name": "duplicate one seed over another",
+   "rejected": true
+  },
+  {
+   "name": "flip the centred k1 and released k2 labels in one run",
+   "rejected": true
+  },
+  {
+   "name": "change one manifest hash",
+   "rejected": true
+  },
+  {
+   "name": "point one worker at the development slice",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "0.5": {
+    "n": 5,
+    "mean": 0.0005283262682303586,
+    "sd": 0.001441108695322008,
+    "ci90": [
+     -0.0008456135993333964,
+     0.0019022661357941135
+    ],
+    "half_width": 0.001373939867563755,
+    "verdict": "equivalent"
+   },
+   "0.6": {
+    "n": 5,
+    "mean": 0.0008167352613501544,
+    "sd": 0.00048540315249420403,
+    "ci90": [
+     0.0003539563292558633,
+     0.0012795141934444454
+    ],
+    "half_width": 0.0004627789320942911,
+    "verdict": "equivalent"
+   },
+   "0.7": {
+    "n": 5,
+    "mean": -8.3634243928421e-05,
+    "sd": 0.0019122264960788672,
+    "ci90": [
+     -0.0019067335197172257,
+     0.0017394650318603836
+    ],
+    "half_width": 0.0018230992757888047,
+    "verdict": "equivalent"
+   },
+   "0.8": {
+    "n": 5,
+    "mean": -0.0018051968145868015,
+    "sd": 0.0032979855196400986,
+    "ci90": [
+     -0.004949466086426161,
+     0.0013390724572525576
+    ],
+    "half_width": 0.003144269271839359,
+    "verdict": "equivalent"
+   }
+  }
+ },
+ "not_checked": [
+  "per-example predictions (not saved by the run), so TPR-gap and accuracy are checked by count identities, not recomputed from predictions",
+  "the in-slice split (training rows 10,000 to 17,999, test rows 18,000 to 19,999): row indices are not saved; the 8,000 and 2,000 denominators are consistent with it"
+ ]
+}

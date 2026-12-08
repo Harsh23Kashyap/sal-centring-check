@@ -1,0 +1,132 @@
+{
+ "train_rows": {
+  "neg_neg": [
+   0,
+   8000
+  ],
+  "neg_pos": [
+   0,
+   8000
+  ],
+  "pos_neg": [
+   0,
+   8000
+  ],
+  "pos_pos": [
+   0,
+   8000
+  ]
+ },
+ "test_rows": [
+  8000,
+  10000
+ ],
+ "size": 20000,
+ "seed": 0,
+ "ratios": {
+  "0.5": {
+   "mlp_epochs": 7,
+   "mlp_seconds": 4.6,
+   "total_seconds": 6.7,
+   "results": {
+    "original": {
+     "acc": 0.75625,
+     "tpr_gap": 0.19032406574051536
+    },
+    "released_k1": {
+     "acc": 0.756125,
+     "tpr_gap": 0.1898726546925597
+    },
+    "released_k2": {
+     "acc": 0.753125,
+     "tpr_gap": 0.17623599235116533
+    },
+    "centred_k1": {
+     "acc": 0.75275,
+     "tpr_gap": 0.17604047829973654
+    }
+   },
+   "extra": {
+    "singular_values_released": [
+     0.447419673204422,
+     0.09672576189041138
+    ],
+    "singular_values_centred": [
+     0.09700516611337662,
+     6.626239071106579e-18
+    ],
+    "mechanism": {
+     "span_u12_vs_group_means_cos": [
+      1.000000238418579,
+      1.0
+     ],
+     "abs_cos_u1_released_vs_mean_difference": 0.0776781439781189,
+     "abs_cos_u1_released_vs_overall_mean": 0.9999934434890747,
+     "abs_cos_u1_centred_vs_mean_difference": 1.0000001192092896
+    }
+   },
+   "boot_centred_k1_minus_released_k2": {
+    "mean": -0.00019219525050378505,
+    "sd": 0.0006712063644088595,
+    "q025": -0.0015763141308202902,
+    "q975": 0.0010508724399772957
+   },
+   "boot_original_minus_released_k2": {
+    "mean": 0.01410342491420757,
+    "sd": 0.003557568199389878
+   }
+  },
+  "0.8": {
+   "mlp_epochs": 8,
+   "mlp_seconds": 5.3,
+   "total_seconds": 7.4,
+   "results": {
+    "original": {
+     "acc": 0.7135,
+     "tpr_gap": 0.4325000000000001
+    },
+    "released_k1": {
+     "acc": 0.712625,
+     "tpr_gap": 0.39398810261224887
+    },
+    "released_k2": {
+     "acc": 0.713375,
+     "tpr_gap": 0.2574657744244854
+    },
+    "centred_k1": {
+     "acc": 0.71425,
+     "tpr_gap": 0.26
+    }
+   },
+   "extra": {
+    "singular_values_released": [
+     1.0318063497543335,
+     0.35796454548835754
+    ],
+    "singular_values_centred": [
+     1.0232625007629395,
+     5.675352357175327e-17
+    ],
+    "mechanism": {
+     "span_u12_vs_group_means_cos": [
+      1.0000001192092896,
+      1.0000001192092896
+     ],
+     "abs_cos_u1_released_vs_mean_difference": 0.9988521337509155,
+     "abs_cos_u1_released_vs_overall_mean": 0.3701409101486206,
+     "abs_cos_u1_centred_vs_mean_difference": 1.0
+    }
+   },
+   "boot_centred_k1_minus_released_k2": {
+    "mean": 0.0024815860011949257,
+    "sd": 0.0030795970466274175,
+    "q025": -0.0033701560620832366,
+    "q975": 0.008494124122586582
+   },
+   "boot_original_minus_released_k2": {
+    "mean": 0.1744651235451242,
+    "sd": 0.012647584508924021
+   }
+  }
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "margin": 0.03,
+ "ratios": {
+  "0.5": {
+   "primary_centred_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.0005283262682303586,
+    "sd": 0.001441108695322008,
+    "ci90": [
+     -0.0008456135993333956,
+     0.0019022661357941126
+    ],
+    "verdict": "equivalent"
+   },
+   "original_minus_released_k2": {
+    "n": 5,
+    "mean": 0.03207125166269368,
+    "sd": 0.00668644835678921,
+    "ci90": [
+     0.02569645287088838,
+     0.03844605045449898
+    ],
+    "verdict": "inconclusive"
+   },
+   "released_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.03226185526820462,
+    "sd": 0.005430371085380702,
+    "ci90": [
+     0.027084589074412843,
+     0.03743912146199639
+    ],
+    "verdict": "inconclusive"
+   },
+   "mean_gap": {
+    "original": 0.14705085808281376,
+    "released_k1": 0.14724146168832472,
+    "released_k2": 0.1149796064201201,
+    "centred_k1": 0.11550793268835044
+   },
+   "mean_acc": {
+    "original": 0.754175,
+    "released_k1": 0.754375,
+    "released_k2": 0.75375,
+    "centred_k1": 0.753825
+   },
+   "mechanism_min_span_cos": 0.9999997019767761,
+   "mechanism_min_centred_cos": 1.0
+  },
+  "0.6": {
+   "primary_centred_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.0008167352613501544,
+    "sd": 0.00048540315249420403,
+    "ci90": [
+     0.0003539563292558636,
+     0.0012795141934444452
+    ],
+    "verdict": "equivalent"
+   },
+   "original_minus_released_k2": {
+    "n": 5,
+    "mean": 0.19234075276386203,
+    "sd": 0.0063441092578788985,
+    "ci90": [
+     0.18629233694215852,
+     0.19838916858556555
+    ],
+    "verdict": "different"
+   },
+   "released_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.19004252229122837,
+    "sd": 0.01051725469539134,
+    "ci90": [
+     0.1800154677253745,
+     0.20006957685708224
+    ],
+    "verdict": "different"
+   },
+   "mean_gap": {
+    "original": 0.2425770580260831,
+    "released_k1": 0.2402788275534494,
+    "released_k2": 0.050236305262221025,
+    "centred_k1": 0.051053040523571194
+   },
+   "mean_acc": {
+    "original": 0.7482749999999999,
+    "released_k1": 0.747925,
+    "released_k2": 0.745975,
+    "centred_k1": 0.745525
+   },
+   "mechanism_min_span_cos": 0.9999998807907104,
+   "mechanism_min_centred_cos": 0.9999998807907104
+  },
+  "0.7": {
+   "primary_centred_k1_minus_released_k2": {
+    "n": 5,
+    "mean": -8.3634243928421e-05,
+    "sd": 0.001912226496078867,
+    "ci90": [
+     -0.0019067335197172244,
+     0.0017394650318603823
+    ],
+    "verdict": "equivalent"
+   },
+   "original_minus_released_k2": {
+    "n": 5,
+    "mean": 0.26744836944014255,
+    "sd": 0.013040406587978236,
+    "ci90": [
+     0.25501576490543676,
+     0.27988097397484835
+    ],
+    "verdict": "different"
+   },
+   "released_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.16069904644282448,
+    "sd": 0.12030315871391212,
+    "ci90": [
+     0.04600311372974021,
+     0.27539497915590877
+    ],
+    "verdict": "different"
+   },
+   "mean_gap": {
+    "original": 0.32093651978632165,
+    "released_k1": 0.21418719678900358,
+    "released_k2": 0.05348815034617911,
+    "centred_k1": 0.05340451610225068
+   },
+   "mean_acc": {
+    "original": 0.7342000000000001,
+    "released_k1": 0.73295,
+    "released_k2": 0.72715,
+    "centred_k1": 0.726775
+   },
+   "mechanism_min_span_cos": 0.9999998211860657,
+   "mechanism_min_centred_cos": 0.9999999403953552
+  },
+  "0.8": {
+   "primary_centred_k1_minus_released_k2": {
+    "n": 5,
+    "mean": -0.0018051968145868015,
+    "sd": 0.0032979855196400986,
+    "ci90": [
+     -0.004949466086426158,
+     0.0013390724572525554
+    ],
+    "verdict": "equivalent"
+   },
+   "original_minus_released_k2": {
+    "n": 5,
+    "mean": 0.27108455108104546,
+    "sd": 0.008051546136661461,
+    "ci90": [
+     0.2634082805342105,
+     0.2787608216278804
+    ],
+    "verdict": "different"
+   },
+   "released_k1_minus_released_k2": {
+    "n": 5,
+    "mean": 0.13507864726369748,
+    "sd": 0.1469898224830433,
+    "ci90": [
+     -0.005060106940714848,
+     0.2752174014681098
+    ],
+    "verdict": "inconclusive"
+   },
+   "mean_gap": {
+    "original": 0.4125114144247495,
+    "released_k1": 0.2765055106074016,
+    "released_k2": 0.1414268633437041,
+    "centred_k1": 0.1396216665291173
+   },
+   "mean_acc": {
+    "original": 0.713375,
+    "released_k1": 0.713025,
+    "released_k2": 0.710875,
+    "centred_k1": 0.71225
+   },
+   "mechanism_min_span_cos": 0.9999997615814209,
+   "mechanism_min_centred_cos": 0.9999998807907104
+  }
+ }
+}

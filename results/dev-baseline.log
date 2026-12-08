@@ -1,0 +1,224 @@
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:51: RuntimeWarning: overflow encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:51: RuntimeWarning: invalid value encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:57: RuntimeWarning: divide by zero encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:57: RuntimeWarning: overflow encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:57: RuntimeWarning: invalid value encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: divide by zero encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: overflow encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: invalid value encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:71: RuntimeWarning: divide by zero encountered in matmul
+  return keep @ keep.T
+./scripts/../src/salcheck.py:71: RuntimeWarning: overflow encountered in matmul
+  return keep @ keep.T
+./scripts/../src/salcheck.py:71: RuntimeWarning: invalid value encountered in matmul
+  return keep @ keep.T
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+0.5 {"original": {"acc": 0.75625, "tpr_gap": 0.19032406574051536}, "released_k1": {"acc": 0.756125, "tpr_gap": 0.1898726546925597}, "released_k2": {"acc": 0.753125, "tpr_gap": 0.17623599235116533}, "centred_k1": {"acc": 0.75275, "tpr_gap": 0.17604047829973654}}
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:51: RuntimeWarning: divide by zero encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:51: RuntimeWarning: overflow encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:51: RuntimeWarning: invalid value encountered in matmul
+  return np.tanh(x @ mlp.coefs_[0] + mlp.intercepts_[0])
+./scripts/../src/salcheck.py:57: RuntimeWarning: divide by zero encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:57: RuntimeWarning: overflow encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:57: RuntimeWarning: invalid value encountered in matmul
+  u, s, _ = np.linalg.svd(h.T @ z / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: divide by zero encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: overflow encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:65: RuntimeWarning: invalid value encountered in matmul
+  u, s, _ = np.linalg.svd(hc.T @ zc / h.shape[0], full_matrices=True)
+./scripts/../src/salcheck.py:71: RuntimeWarning: divide by zero encountered in matmul
+  return keep @ keep.T
+./scripts/../src/salcheck.py:71: RuntimeWarning: overflow encountered in matmul
+  return keep @ keep.T
+./scripts/../src/salcheck.py:71: RuntimeWarning: invalid value encountered in matmul
+  return keep @ keep.T
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+./scripts/../src/salcheck.py:85: RuntimeWarning: divide by zero encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: overflow encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./scripts/../src/salcheck.py:85: RuntimeWarning: invalid value encountered in matmul
+  htr, hte = htr @ proj, hte @ proj
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: divide by zero encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: overflow encountered in matmul
+  ret = a @ b
+./environment/.venv/lib/python3.12/site-packages/sklearn/utils/extmath.py:203: RuntimeWarning: invalid value encountered in matmul
+  ret = a @ b
+0.8 {"original": {"acc": 0.7135, "tpr_gap": 0.4325000000000001}, "released_k1": {"acc": 0.712625, "tpr_gap": 0.39398810261224887}, "released_k2": {"acc": 0.713375, "tpr_gap": 0.2574657744244854}, "centred_k1": {"acc": 0.71425, "tpr_gap": 0.26}}

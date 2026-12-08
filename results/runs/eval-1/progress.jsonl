@@ -1,0 +1,5 @@
+{"step": "fetch", "returncode": 0, "seconds": 74.26}
+{"step": "ratio 0.5", "returncode": 0, "seconds": 39.065}
+{"step": "ratio 0.6", "returncode": 0, "seconds": 37.56}
+{"step": "ratio 0.7", "returncode": 0, "seconds": 45.315}
+{"step": "ratio 0.8", "returncode": 0, "seconds": 38.954}

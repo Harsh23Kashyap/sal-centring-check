@@ -1,0 +1,58 @@
+{
+  "paper": {
+    "title": "Gold Doesn't Always Glitter: Spectral Removal of Linear and Nonlinear Guarded Attribute Information",
+    "version": "EACL 2023 camera-ready PDF from the author homepage; arXiv 2203.07893 v4",
+    "url": "https://homepages.inf.ed.ac.uk/scohen/eacl23gold.pdf",
+    "pdf_sha256": "542d688e10998dd6b334d685e9f2b6f20861a1fc7e65171c4830ce1d0f026777"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "1 Introduction",
+    "2 Problem Formulation and Notation",
+    "3 Erasing Principal Directions (3.1 SVD on Cross-covariance Matrix, 3.2 The SAL Algorithm, 3.3 Connection to CCA and PCA)",
+    "5 Datasets paragraph",
+    "5.2.1 Fair Sentiment Analysis (task, data, evaluation measures, results, Table 2)",
+    "5.3 Scarce Protected Attribute Labels (Table 4)",
+    "Limitations"
+  ],
+  "pages_total": 12,
+  "pages_read": 7,
+  "pages_skimmed": 5,
+  "pages_read_list": [1, 2, 3, 5, 6, 7, 9],
+  "pages_skimmed_list": [4, 8, 10, 11, 12],
+  "figures_total": 3,
+  "figures_inspected": [
+    "Table 2 (page 7, rendered as an image and checked against the text extraction)",
+    "Table 3 (page 7, rendered as an image; not reproduced)",
+    "Table 4 (page 7, text extraction)",
+    "Figure 1 (page 1, caption only; not part of the reproduced result)"
+  ],
+  "code": {
+    "repo": "https://github.com/jasonshaoshun/SAL",
+    "commit": "91f5a5c6e8cd6c27f8339df63f635bb21de5359d",
+    "license": "MIT",
+    "files_read": [
+      {"path": "run_deepmoji_debiasing.sh", "lines": 31},
+      {"path": "download_data.sh", "lines": 30},
+      {"path": "src/data/deepmoji_split.py", "lines": 38},
+      {"path": "src/framework/config/deep_moji.jsonnet", "lines": 37},
+      {"path": "src/framework/dataset_readers/deep_moji_reader.py", "lines": 52},
+      {"path": "src/framework/models/deep_moji_model.py", "lines": 82},
+      {"path": "src/deepmoji/deepmoji_debias.py", "lines": 81},
+      {"path": "notebooks/notebook_fair-sentiment_SAL.ipynb (code cells for load_data, get_TPR, rms, calc_plot_tpr, check_result)", "lines": 0}
+    ]
+  },
+  "excluded": [
+    {"path": "src/debias.py", "reason": "INLP baseline projection; the card reproduces SAL against the original representation, INLP is not on the reproduced path"},
+    {"path": "notebooks/*kSAL*.ipynb and Section 4", "reason": "kernel variant; the paper reports about five hours of CPU for 15,000 examples"},
+    {"path": "biasbios and BERT experiments (Table 3)", "reason": "biasbios labels are released only as Python pickles, which the package rules forbid loading"},
+    {"path": "word embedding experiments (Section 5.1)", "reason": "needs GloVe 42B (about 5 GB zipped); not on the reproduced path"}
+  ],
+  "open_questions": [
+    "Section 5 says 10K training examples for fair sentiment, but Section 5.3 and the notebook use 100,000 (size=100000); which size produced Table 2?",
+    "Table 2 reports single runs; how much do the numbers move across MLP training seeds and data shuffles?",
+    "deepmoji_split.py shuffles with np.random.shuffle and no seed, so the exact train/dev/test split cannot be recovered.",
+    "The notebook evaluates on the test split sampled at ratio 0.5 with size=100000, but each test file holds only 2,000 rows, so the test set is 8,000 balanced rows (the paper reports 7,998 for the kernel test set)."
+  ]
+}

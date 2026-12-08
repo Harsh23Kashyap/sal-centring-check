@@ -1,0 +1,4 @@
+# Structural numbers: the paper year, its arXiv identifier and the CC BY licence version
+2023
+2203.07893
+4.0
