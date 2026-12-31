@@ -12,7 +12,7 @@
   <header class="masthead">
     <p class="kicker">Independent check of one result from Shao, Ziser and Cohen, EACL 2023</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" hidden>
       <p>Couldn’t load the saved results. Check your connection and try again.</p>
@@ -35,7 +35,7 @@
       </section>
 
       <section id="bench" class="bench" aria-labelledby="bench-title">
-        <h2 id="bench-title">Case bench: one training ratio from our run</h2>
+        <h2 id="bench-title">Compare the saved error rates at one training ratio</h2>
         <p class="note">Pick a ratio to see its four conditions side by side, check the extension's verdict against the band, and export a note that the bundled checker can verify.</p>
         <div class="bench-controls">
           <fieldset>
@@ -72,7 +72,7 @@
         <h2 id="more">Paper, reproduction and our work</h2>
 
         <details>
-          <summary>The paper: what it set out to do and its method</summary>
+          <summary>How SAL removes information about a guarded attribute</summary>
           <p>Shao, Ziser and Cohen ask how to remove information about a protected attribute, such as an author's dialect group, from text representations without hurting the main task. Their method, spectral attribute removal (SAL), computes the covariance between the representations and the attribute labels, takes its singular value decomposition, and projects the representations onto the space orthogonal to the top k singular directions. A classifier is then trained on the projected vectors.</p>
           <p>In the fair sentiment setting, the vectors come from DeepMoji encodings of TwitterAAE tweets. The training ratio sets how unevenly the two author groups are split within each sentiment class. Fairness is measured as the TPR-gap: the difference in true positive rate between the two groups.</p>
         </details>
