@@ -1,5 +1,7 @@
 # Centring check for spectral attribute removal (SAL)
 
+[Open the interactive study](https://harsh23kashyap.github.io/sal-centring-check/)
+
 An independent study of Shao, Ziser and Cohen, "Gold Doesn't Always Glitter: Spectral Removal of Linear and Nonlinear Guarded Attribute Information" (EACL 2023, arXiv 2203.07893). Not affiliated with or endorsed by its authors. Built by Harsh Kashyap.
 
 ## Question
