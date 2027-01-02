@@ -81,7 +81,7 @@ function bandChart(target: HTMLElement, rows: RatioRow[], selected: string | nul
       t.textContent = label;
       root.append(t);
     }
-    const yl = svg("text", { x: 4, y: top + 4, class: "tick-label" });
+    const yl = svg("text", { x: 4, y: top + 4, class: "tick-label ratio-axis-title" });
     yl.textContent = "ratio";
     root.append(yl);
   }
